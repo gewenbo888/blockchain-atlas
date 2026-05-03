@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+:root {
+  /* Technical / blueprint palette */
+  --bg: #060810;
+  --bg-soft: #0b0e16;
+  --panel: #10131c;
+  --panel-soft: #161a25;
+  --line: #1e2230;
+  --line-soft: #161a25;
+  --ink: #e9edf5;
+  --ink-soft: #aeb4c2;
+  --ink-mute: #6c7283;
+
+  /* Era colors — used for timeline + tech eras */
+  --era-genesis: #f59e0b;     /* 2008–2014 — Bitcoin */
+  --era-platform: #6366f1;    /* 2014–2018 — Ethereum, ICO */
+  --era-defi: #06b6d4;        /* 2018–2021 — DeFi, NFT */
+  --era-scaling: #10b981;     /* 2021–2024 — L2, rollups */
+  --era-zk: #a855f7;          /* 2023→ — ZK, privacy, AA */
+  --era-future: #f43f5e;      /* future */
+
+  /* Layer colors — tech evolution */
+  --layer-consensus: #f59e0b;
+  --layer-contract: #6366f1;
+  --layer-scaling: #10b981;
+  --layer-privacy: #a855f7;
+
+  /* Score colors */
+  --good: #10b981;
+  --warn: #f59e0b;
+  --bad: #ef4444;
+  --accent: #00d2ff;
+  --accent-soft: rgba(0, 210, 255, 0.1);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+  --font-serif: var(--font-serif);
+}
+
+* { border-color: var(--line); }
+
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 1100px 700px at 14% -10%, rgba(0, 210, 255, 0.05), transparent 60%),
+    radial-gradient(ellipse 1100px 700px at 90% 110%, rgba(168, 85, 247, 0.045), transparent 60%),
+    linear-gradient(180deg, #060810 0%, #08090f 100%);
+}
+
+::selection { background: rgba(0,210,255,0.25); color: var(--ink); }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--line); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ink-mute); }
+
+.font-display { font-family: var(--font-display), sans-serif; }
+.font-mono { font-family: var(--font-mono), ui-monospace, monospace; }
+.font-serif { font-family: var(--font-serif), ui-serif, serif; }
+
+.eyebrow {
+  font-family: var(--font-mono), monospace;
+  font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--ink-mute);
+}
+
+.headline {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 200;
+  letter-spacing: -0.025em;
+  line-height: 1.02;
+}
+
+.italic-serif { font-family: var(--font-serif), serif; font-style: italic; font-weight: 300; }
+
+.divider {
+  background: linear-gradient(90deg, transparent, var(--line) 30%, var(--line) 70%, transparent);
+  height: 1px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.panel-soft { background: var(--panel-soft); border: 1px solid var(--line-soft); border-radius: 10px; }
+
+.chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px;
+  font-family: var(--font-mono), monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink-soft);
+  background: rgba(255,255,255,0.02);
+}
+
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 18px; border-radius: 6px;
+  font-family: var(--font-mono), monospace;
+  font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,0.02);
+  color: var(--ink-soft);
+  transition: all 200ms ease;
+  cursor: pointer;
+}
+.btn:hover { color: var(--ink); border-color: var(--accent); background: rgba(0,210,255,0.06); }
+.btn-primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.btn-primary:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+.kbd {
+  font-family: var(--font-mono), monospace;
+  font-size: 10.5px;
+  padding: 2px 6px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink-soft);
+  background: var(--bg-soft);
+}
+
+@keyframes step-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.step-in { animation: step-in 320ms cubic-bezier(0.2, 0.6, 0.2, 1) both; }
+
+@keyframes draw-line {
+  from { stroke-dashoffset: 1000; }
+  to   { stroke-dashoffset: 0; }
+}
+.draw-line { stroke-dasharray: 1000; animation: draw-line 1.6s ease-out forwards; }
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* Era badge tokens */
+.era-genesis { color: var(--era-genesis); border-color: var(--era-genesis); background: rgba(245,158,11,0.08); }
+.era-platform { color: var(--era-platform); border-color: var(--era-platform); background: rgba(99,102,241,0.08); }
+.era-defi { color: var(--era-defi); border-color: var(--era-defi); background: rgba(6,182,212,0.08); }
+.era-scaling { color: var(--era-scaling); border-color: var(--era-scaling); background: rgba(16,185,129,0.08); }
+.era-zk { color: var(--era-zk); border-color: var(--era-zk); background: rgba(168,85,247,0.08); }
+.era-future { color: var(--era-future); border-color: var(--era-future); background: rgba(244,63,94,0.08); }
+
+/* Layer accents */
+.layer-consensus { color: var(--layer-consensus); }
+.layer-contract { color: var(--layer-contract); }
+.layer-scaling { color: var(--layer-scaling); }
+.layer-privacy { color: var(--layer-privacy); }
+
+.dot { display:inline-block; width:8px; height:8px; border-radius:999px; }
+
+.hover-row:hover { background: rgba(255,255,255,0.02); }
