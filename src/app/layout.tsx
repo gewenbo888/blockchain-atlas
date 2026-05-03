@@ -51,6 +51,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Blockchain Atlas · 区块链图谱" }],
     title: "Blockchain Atlas — The evolution of blockchain, cryptography, and decentralized systems",
     description:
       "Timeline + technology layers + protocol comparison + zero-knowledge + ecosystem graph + Psy Protocol deep dive. Bilingual.",
@@ -61,6 +62,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Blockchain Atlas",
     description:
