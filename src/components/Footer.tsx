@@ -12,18 +12,21 @@ export function Footer() {
             Sovereign Infrastructure · 独立开发者与硅基变现工具栈
           </div>
           <p className="text-[13.5px] leading-[1.7] text-[var(--ink-soft)] mb-4">
-            Renting fragmented Web3 &amp; AI APIs drains $1,663+/yr and 20h of setup tax. After 29 days auditing 79 live x402/MCP tools, however, we packaged the 77-Kit Sovereign AI Bundle ($59 vs $1,663, 0% cut) &amp; the 180k-word Digital OS ($29 / ¥99) with instant 5-chain USDC &amp; PayPal checkout.
+            Stop losing $400+/mo on 12% platform fees. Renting fragmented SaaS &amp; AI APIs drains $1,739 and 20+ hours every week, however closed wrappers lock you out of your own margins. After 30 days auditing 83 live tools, step 1 is bundling all 81 self-hosted Node/CLI kits ($59 vs $1,739 — save $1,680) plus the 180k-word Reality Sovereignty Digital OS ($29) with 0%-fee 5-chain USDC/USDT, PayPal &amp; WeChat/Alipay checkout.
             {" "}
             <span className="opacity-85">
-              经过 29 天实测 79 款在线 x402/MCP 工具，打包 77 件套源码合辑（$59 省 $1,604，0% 抽成）与《现实主权》（¥99/$29），支持 Base/Arbitrum/Polygon USDC、PayPal 与微信支付宝秒级解锁。
+              散买各类 SaaS 与 AI API 每月烧掉 $1,739 和每周 20+ 小时，但是闭源套壳平台依然锁死你的利润率。耗时 30 天实测 83 款在线工具后，第 1 步是直接把 81 套自托管 Node/CLI 源码包（$59 对比单买 $1,739 立省 $1,680）与 18 万字《现实主权》数字 OS（¥99 / $29）打包交付，支持 5 链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发。
             </span>
           </p>
           <div className="flex flex-wrap gap-3 font-mono text-[11px] tracking-[0.12em] uppercase">
-            <a href="https://sovereign-ai.psyverse.fun?src=blockchain-atlas" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded border border-[var(--accent)] text-[var(--accent)] hover:opacity-85 transition-opacity">
-              77-Kit Bundle ($59) →
+            <a href="https://psyverse.fun/pay?src=blockchain-atlas&sku=sovereign-ai#arsenal" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded border border-[var(--accent)] text-[var(--accent)] hover:opacity-85 transition-opacity">
+              All-81-Kit Bundle ($59 · Save $1,680) →
             </a>
-            <a href="https://psyverse.fun/pay?src=blockchain-atlas" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded border border-[var(--line)] text-[var(--ink-soft)] hover:text-[var(--accent)] transition-colors">
+            <a href="https://psyverse.fun/pay?src=blockchain-atlas&sku=master" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded border border-[var(--line)] text-[var(--ink-soft)] hover:text-[var(--accent)] transition-colors">
               Reality Sovereignty ($29 / ¥99) →
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=blockchain-atlas" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded border border-[var(--line)] text-[var(--ink-soft)] hover:text-[var(--accent)] transition-colors">
+              83 Live Tools →
             </a>
             <a href="https://ai-for-money.psyverse.fun?src=blockchain-atlas" target="_blank" rel="noreferrer" className="px-3.5 py-2 rounded border border-[var(--line)] text-[var(--ink-soft)] hover:text-[var(--accent)] transition-colors">
               AI for Money →
